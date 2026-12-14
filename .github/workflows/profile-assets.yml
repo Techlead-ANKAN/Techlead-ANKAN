@@ -1,35 +1,70 @@
-name: Refresh profile assets
+# Generates the contribution snake and the activity dashboard for the profile README.
+#
+# - Reads only public data, using the built-in GITHUB_TOKEN (no secrets to create).
+# - Writes the results to a separate "output" branch, so no commits land on the default
+#   branch and your contribution graph is never inflated by this automation.
+# - The "output" branch is rebuilt as a single commit on each run, so it never grows.
+
+name: Profile assets
+
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '17 3 * * 1'
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-assets.yml"
+      - ".github/scripts/generate_dashboard.py"
+
+# Least privilege: contents:write is required only to update the "output" branch.
 permissions:
   contents: write
+
 concurrency:
   group: profile-assets
-  cancel-in-progress: false
+  cancel-in-progress: true
+
 jobs:
-  refresh:
+  generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - name: Generate public repository dashboard
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/update_activity.py
-      - name: Generate personal contribution snake
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare output directory
+        run: mkdir -p dist
+
+      # Official action from the snk project (github.com/Platane/snk).
+      # Colours match the profile palette.
+      - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Techlead-ANKAN
-          outputs: assets/generated/snake.svg?color_snake=%235eead4&color_dots=%23161f2e,%23234449,%232d716d,%2344a99d,%235eead4
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#38BDF8&color_dots=#1A2638,#0F4F52,#168A82,#2BC4B0,#5EEAD4
+
+      - name: Generate activity dashboard
         env:
-          GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit changed assets only
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/generated/
-          if ! git diff --cached --quiet; then
-            git commit -m 'chore: refresh profile graphics'
-            git push
-          fi
+          python3 .github/scripts/generate_dashboard.py \
+            --user "$PROFILE_USER" \
+            --dashboard dist/dashboard.svg \
+            --snake dist/github-snake.svg
+
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Update generated profile assets"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
