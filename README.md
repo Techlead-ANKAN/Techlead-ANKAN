@@ -1,48 +1,67 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="Ankan Maity — Software Development and Backend Engineering" width="100%" />
 
-  <a href="https://techlead-ankan.com/"><img src="https://img.shields.io/badge/Portfolio-101b2a?style=for-the-badge&amp;logo=vercel&amp;logoColor=5eead4" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ankan-maity/"><img src="https://img.shields.io/badge/LinkedIn-101b2a?style=for-the-badge&amp;logo=linkedin&amp;logoColor=5eead4" alt="LinkedIn" /></a>
-  <a href="https://stackoverflow.com/users/21940590/ankan-maity"><img src="https://img.shields.io/badge/Stack_Overflow-101b2a?style=for-the-badge&amp;logo=stackoverflow&amp;logoColor=5eead4" alt="Stack Overflow" /></a>
+<img src="assets/hero.svg" alt="Ankan Maity, Software Developer. Engineering with purpose. Building with precision." width="100%">
+
+<p>
+  <a href="https://techlead-ankan.com/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ankan-maity/"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://stackoverflow.com/users/21940590/ankan-maity"><b>Stack Overflow</b></a>
+</p>
+
 </div>
 
-## Developer identity
+## Profile
 
-I'm **Ankan Maity**, a software developer interested in building reliable applications, thoughtful interfaces and well-structured backend systems. My technical background spans full-stack web development, programming languages and databases.
+<img src="assets/engineering-identity.svg" alt="Profile card. Name: Ankan Maity. Role: Software Developer. Focus: backend, full-stack and API development. Interests: real-time systems, data design, automation. Approach: readable code on a reliable foundation." width="100%">
 
-I value readable code, meaningful abstractions and practical solutions to real problems.
+I’m Ankan Maity, a software developer focused on backend engineering, full-stack development and API design. I’m drawn to the structural side of software: how data moves through a system, where responsibilities belong, and how an application stays dependable as it grows.
 
-<img src="assets/engineering.svg" alt="Engineering interests: backend systems, full-stack development, data and architecture" width="100%" />
+My work spans Node.js, Express and Django on the server, React on the client, and MongoDB, MySQL and Supabase for data.
 
-## Technical arsenal
+## Engineering interests
 
-| Domain | Technologies |
+<img src="assets/engineering-interests.svg" alt="Engineering interests: backend engineering, API design, full-stack applications, database design, real-time applications, software architecture, automation and scalable design." width="100%">
+
+## Toolkit
+
+<img src="assets/toolkit.svg" alt="Toolkit. Programming languages: Python, JavaScript, Java, C++. Backend development: Node.js, Express.js, Django, REST APIs, Socket.io. Frontend development: React, Redux, HTML, CSS, Tailwind CSS. Databases and data platforms: MongoDB, MySQL, Supabase. Development tools and platforms: Git, GitHub, AWS." width="100%">
+
+<details>
+<summary>Toolkit as text</summary>
+
+| Area | Technologies |
 | :--- | :--- |
-| Languages | `Python` · `JavaScript` · `Java` · `C++` |
-| Backend | `Node.js` · `Express` · `Django` · `Socket.io` · `REST APIs` |
-| Frontend | `React` · `Redux` · `Tailwind CSS` |
-| Data | `MongoDB` · `MySQL` · `Supabase` |
-| Platforms & tools | `GitHub` · `AWS` · `Framer` |
+| Programming languages | Python, JavaScript, Java, C++ |
+| Backend development | Node.js, Express.js, Django, REST APIs, Socket.io |
+| Frontend development | React, Redux, HTML, CSS, Tailwind CSS |
+| Databases and data platforms | MongoDB, MySQL, Supabase |
+| Development tools and platforms | Git, GitHub, AWS |
 
-<div align="center">
-  <img src="assets/toolkit.svg" alt="Technology labels for Python, JavaScript, Java, C++, Node.js, React, MongoDB, MySQL and GitHub" width="100%" />
-</div>
+</details>
 
-## Engineering philosophy
+## Engineering principles
 
-<img src="assets/principles.svg" alt="Engineering principles: clarity, reliability, precision and evolution" width="100%" />
+<img src="assets/engineering-principles.svg" alt="Engineering principles. Clean, maintainable code: clear names and small units, so the next change is easy. Security by default: validate input, limit access and protect data from the start. Reliable architecture: clear boundaries between parts, so failures stay contained. Thoughtful problem-solving: understand the problem fully before choosing the tool. Efficiency with intent: measure first, then optimise what actually matters. Useful user experience: software exists to make someone’s task easier." width="100%">
 
-## GitHub intelligence
+## GitHub activity
 
-<!-- Generated locally by the included workflow; a neutral initial card is supplied. -->
-<img src="assets/generated/activity.svg" alt="Public GitHub repository metrics for Techlead-ANKAN" width="100%" />
+<img src="https://raw.githubusercontent.com/Techlead-ANKAN/Techlead-ANKAN/output/dashboard.svg" alt="GitHub activity dashboard for Techlead-ANKAN: contributions, commits, pull requests, repositories, stars, streaks, contribution mix and repository languages." width="100%">
 
-## Contribution activity
+<img src="https://raw.githubusercontent.com/Techlead-ANKAN/Techlead-ANKAN/output/github-snake.svg" alt="Contribution graph of Techlead-ANKAN with an animated snake moving across the calendar." width="100%">
 
-<img src="assets/generated/snake.svg" alt="Personal GitHub contribution snake" width="100%" />
+<sub>Generated automatically from public GitHub activity and refreshed daily.</sub>
 
-[Explore my repositories](https://github.com/Techlead-ANKAN?tab=repositories) · [View contribution activity](https://github.com/Techlead-ANKAN)
+## Digital presence
 
-<div align="center">
-  <img src="assets/footer.svg" alt="Ankan Maity — Build with intent" width="100%" />
-</div>
+| Platform | Profile |
+| :--- | :--- |
+| Portfolio | [techlead-ankan.com](https://techlead-ankan.com/) |
+| LinkedIn | [linkedin.com/in/ankan-maity](https://www.linkedin.com/in/ankan-maity/) |
+| GitHub | [github.com/Techlead-ANKAN](https://github.com/Techlead-ANKAN) |
+| Stack Overflow | [stackoverflow.com/users/21940590/ankan-maity](https://stackoverflow.com/users/21940590/ankan-maity) |
+
+<br>
+
+<img src="assets/footer.svg" alt="ANKAN MAITY, Techlead-ANKAN. Make it correct. Make it clear. Make it last." width="100%">
